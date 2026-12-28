@@ -1,0 +1,284 @@
+﻿nuts_code,region,country,heating_kwh_year,price_eur_kwh,cost_eur_year,cost_gbp_year
+SE33,"Övre Norrland",Sweden,1845,0.3062,565,472
+SE32,"Mellersta Norrland",Sweden,1614,0.3062,494,413
+UKM5,"North Eastern Scotland",United Kingdom,1053,0.4553,479,400
+UKM6,"Highlands and Islands",United Kingdom,1030,0.4553,469,391
+UKM7,"Eastern Scotland",United Kingdom,1013,0.4553,461,385
+FI1D,"Pohjois- ja Itä-Suomi",Finland,1709,0.2694,460,384
+UKM9,"Southern Scotland",United Kingdom,957,0.4553,436,364
+UKC2,"Northumberland and Tyne and Wear",United Kingdom,939,0.4553,427,357
+SE31,"Norra Mellansverige",Sweden,1383,0.3062,423,354
+ITC2,"Valle d’Aosta/Vallée d’Aoste",Italy,1335,0.3142,419,350
+UKC1,"Tees Valley and Durham",United Kingdom,920,0.4553,419,350
+UKM8,"West Central Scotland",United Kingdom,915,0.4553,417,348
+AT33,"Tirol",Austria,1269,0.3260,414,346
+UKD1,"Cumbria",United Kingdom,906,0.4553,412,344
+UKE2,"North Yorkshire",United Kingdom,872,0.4553,397,331
+UKL2,"East Wales",United Kingdom,842,0.4553,384,320
+ITH1,"Provincia Autonoma di Bolzano/Bozen",Italy,1215,0.3142,382,319
+FI19,"Länsi-Suomi",Finland,1409,0.2694,380,317
+UKE4,"West Yorkshire",United Kingdom,828,0.4553,377,315
+AT32,"Salzburg",Austria,1154,0.3260,376,314
+UKD4,"Lancashire",United Kingdom,809,0.4553,369,308
+UKD3,"Greater Manchester",United Kingdom,807,0.4553,367,307
+UKG2,"Shropshire and Staffordshire",United Kingdom,805,0.4553,366,306
+UKL1,"West Wales and The Valleys",United Kingdom,796,0.4553,362,302
+UKF1,"Derbyshire and Nottinghamshire",United Kingdom,794,0.4553,362,302
+NO07,"Nord-Norge",Norway,1806,0.1993,360,301
+UKE3,"South Yorkshire",United Kingdom,784,0.4553,357,298
+UKD6,"Cheshire",United Kingdom,782,0.4553,356,297
+UKE1,"East Yorkshire and Northern Lincolnshire",United Kingdom,782,0.4553,356,297
+AT34,"Vorarlberg",Austria,1088,0.3260,355,296
+FI1C,"Etelä-Suomi",Finland,1311,0.2694,353,295
+UKG1,"Herefordshire, Worcestershire and Warwickshire",United Kingdom,774,0.4553,352,294
+UKF2,"Leicestershire, Rutland and Northamptonshire",United Kingdom,770,0.4553,351,293
+UKF3,"Lincolnshire",United Kingdom,770,0.4553,350,293
+UKG3,"West Midlands",United Kingdom,769,0.4553,350,292
+SE12,"Östra Mellansverige",Sweden,1130,0.3062,346,289
+SE11,"Stockholm",Sweden,1121,0.3062,343,287
+UKJ1,"Berkshire, Buckinghamshire and Oxfordshire",United Kingdom,754,0.4553,343,287
+AT21,"Kärnten",Austria,1052,0.3260,343,286
+DE23,"Oberpfalz",Germany,943,0.3618,341,285
+DE24,"Oberfranken",Germany,943,0.3618,341,285
+UKK1,"Gloucestershire, Wiltshire and Bristol/Bath area",United Kingdom,749,0.4553,341,285
+DED4,"Chemnitz",Germany,940,0.3618,340,284
+DE27,"Schwaben",Germany,939,0.3618,340,284
+UKH2,"Bedfordshire and Hertfordshire",United Kingdom,743,0.4553,338,283
+UKH1,"East Anglia",United Kingdom,742,0.4553,338,282
+DE14,"Tübingen",Germany,933,0.3618,337,282
+FI1B,"Helsinki-Uusimaa",Finland,1249,0.2694,337,281
+NO02,"Innlandet",Norway,1675,0.1993,334,279
+UKD7,"Merseyside",United Kingdom,730,0.4553,332,278
+DE21,"Oberbayern",Germany,914,0.3618,331,276
+SE21,"Småland med öarna",Sweden,1075,0.3062,329,275
+UKH3,"Essex",United Kingdom,723,0.4553,329,275
+DE22,"Niederbayern",Germany,908,0.3618,328,274
+AT22,"Steiermark",Austria,999,0.3260,326,272
+UKK2,"Dorset and Somerset",United Kingdom,714,0.4553,325,271
+DEG0,"Thüringen",Germany,897,0.3618,324,271
+UKJ2,"Surrey, East and West Sussex",United Kingdom,711,0.4553,324,270
+UKK4,"Devon",United Kingdom,710,0.4553,323,270
+UKJ4,"Kent",United Kingdom,709,0.4553,323,270
+DE25,"Mittelfranken",Germany,890,0.3618,322,269
+UKJ3,"Hampshire and Isle of Wight",United Kingdom,706,0.4553,322,269
+DE73,"Kassel",Germany,888,0.3618,321,268
+SE23,"Västsverige",Sweden,1048,0.3062,321,268
+UKI6,"Outer London - South",United Kingdom,703,0.4553,320,267
+IE06,"Eastern and Midland",Ireland,822,0.3871,318,266
+IE04,"Northern and Western",Ireland,819,0.3871,317,265
+BE34,"Prov. Luxembourg (BE)",Belgium,878,0.3575,314,262
+DED2,"Dresden",Germany,867,0.3618,314,262
+DEB2,"Trier",Germany,866,0.3618,313,261
+FI20,"Åland",Finland,1159,0.2694,312,261
+DE72,"Gießen",Germany,862,0.3618,312,260
+ITH2,"Provincia Autonoma di Trento",Italy,988,0.3142,310,259
+DE13,"Freiburg",Germany,857,0.3618,310,259
+DE80,"Mecklenburg-Vorpommern",Germany,854,0.3618,309,258
+DE26,"Unterfranken",Germany,851,0.3618,308,257
+DEA5,"Arnsberg",Germany,850,0.3618,308,257
+PL84,"Podlaskie",Poland,1025,0.2999,307,257
+UKI5,"Outer London - East and North East",United Kingdom,673,0.4553,307,256
+DEF0,"Schleswig-Holstein",Germany,845,0.3618,306,255
+DE91,"Braunschweig",Germany,845,0.3618,306,255
+UKK3,"Cornwall and Isles of Scilly",United Kingdom,668,0.4553,304,254
+UKI7,"Outer London - West and North West",United Kingdom,667,0.4553,304,254
+DE11,"Stuttgart",Germany,839,0.3618,304,254
+DE40,"Brandenburg",Germany,833,0.3618,301,252
+NO06,"Trøndelag",Norway,1506,0.1993,300,251
+DE93,"Lüneburg",Germany,826,0.3618,299,249
+PL62,"Warmińsko-mazurskie",Poland,993,0.2999,298,249
+DEE0,"Sachsen-Anhalt",Germany,820,0.3618,297,248
+DEB1,"Koblenz",Germany,818,0.3618,296,247
+AT31,"Oberösterreich",Austria,908,0.3260,296,247
+DE60,"Hamburg",Germany,818,0.3618,296,247
+BE33,"Prov. Liège",Belgium,827,0.3575,296,247
+IE05,"Southern",Ireland,757,0.3871,293,245
+DED5,"Leipzig",Germany,809,0.3618,293,244
+DEA4,"Detmold",Germany,809,0.3618,293,244
+DE12,"Karlsruhe",Germany,808,0.3618,292,244
+SE22,"Sydsverige",Sweden,949,0.3062,290,243
+DE50,"Bremen",Germany,799,0.3618,289,241
+DE92,"Hannover",Germany,799,0.3618,289,241
+PL21,"Małopolskie",Poland,963,0.2999,289,241
+PL81,"Lubelskie",Poland,962,0.2999,289,241
+DEC0,"Saarland",Germany,798,0.3618,289,241
+PL63,"Pomorskie",Poland,960,0.2999,288,240
+DE30,"Berlin",Germany,792,0.3618,287,239
+DE71,"Darmstadt",Germany,792,0.3618,287,239
+PL72,"Świętokrzyskie",Poland,953,0.2999,286,239
+PL92,"Mazowiecki regionalny",Poland,951,0.2999,285,238
+DE94,"Weser-Ems",Germany,787,0.3618,285,238
+AT12,"Niederösterreich",Austria,871,0.3260,284,237
+UKI3,"Inner London - West",United Kingdom,624,0.4553,284,237
+NO08,"Oslo og Viken",Norway,1416,0.1993,282,236
+UKI4,"Inner London - East",United Kingdom,620,0.4553,282,236
+BE35,"Prov. Namur",Belgium,788,0.3575,282,235
+NO0A,"Vestlandet",Norway,1408,0.1993,281,234
+DEB3,"Rheinhessen-Pfalz",Germany,773,0.3618,280,234
+PL82,"Podkarpackie",Poland,931,0.2999,279,233
+PL22,"Śląskie",Poland,930,0.2999,279,233
+DEA2,"Köln",Germany,768,0.3618,278,232
+PL61,"Kujawsko-pomorskie",Poland,926,0.2999,278,232
+CZ05,"Severovýchod",Czechia,962,0.2884,277,232
+NO09,"Agder og Sør-Østlandet",Norway,1389,0.1993,277,231
+CZ03,"Jihozápad",Czechia,960,0.2884,277,231
+PL71,"Łódzkie",Poland,920,0.2999,276,230
+PL91,"Warszawski stołeczny",Poland,918,0.2999,275,230
+CZ08,"Moravskoslezsko",Czechia,955,0.2884,275,230
+LV00,"Latvija",Latvia,1138,0.2415,275,230
+DEA3,"Münster",Germany,758,0.3618,274,229
+CZ04,"Severozápad",Czechia,948,0.2884,273,228
+CZ07,"Střední Morava",Czechia,946,0.2884,273,228
+RO12,"Centru",Romania,960,0.2836,272,227
+PL42,"Zachodniopomorskie",Poland,905,0.2999,271,227
+PL51,"Dolnośląskie",Poland,900,0.2999,270,225
+CZ06,"Jihovýchod",Czechia,930,0.2884,268,224
+PL41,"Wielkopolskie",Poland,885,0.2999,265,222
+BE32,"Prov. Hainaut",Belgium,734,0.3575,263,219
+PL52,"Opolskie",Poland,875,0.2999,262,219
+BE31,"Prov. Brabant wallon",Belgium,730,0.3575,261,218
+DEA1,"Düsseldorf",Germany,716,0.3618,259,216
+RO21,"Nord-Est",Romania,913,0.2836,259,216
+BE22,"Prov. Limburg (BE)",Belgium,721,0.3575,258,215
+CZ02,"Střední Čechy",Czechia,893,0.2884,257,215
+AT11,"Burgenland",Austria,786,0.3260,256,214
+PL43,"Lubuskie",Poland,854,0.2999,256,214
+EE00,"Eesti",Estonia,1193,0.2118,253,211
+BE21,"Prov. Antwerpen",Belgium,703,0.3575,251,210
+BE24,"Prov. Vlaams-Brabant",Belgium,701,0.3575,251,209
+BE10,"Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest",Belgium,698,0.3575,250,208
+ITC1,"Piemonte",Italy,791,0.3142,248,207
+BE25,"Prov. West-Vlaanderen",Belgium,694,0.3575,248,207
+BE23,"Prov. Oost-Vlaanderen",Belgium,689,0.3575,246,206
+CZ01,"Praha",Czechia,854,0.2884,246,206
+RO11,"Nord-Vest",Romania,868,0.2836,246,206
+AT13,"Wien",Austria,744,0.3260,242,202
+LT01,"Sostinės regionas",Lithuania,1096,0.2162,237,198
+LT02,"Vidurio ir vakarų Lietuvos regionas",Lithuania,1076,0.2162,233,194
+ITH4,"Friuli-Venezia Giulia",Italy,728,0.3142,229,191
+ITC4,"Lombardia",Italy,713,0.3142,224,187
+DK05,"Nordjylland",Denmark,941,0.2375,223,187
+RO42,"Vest",Romania,782,0.2836,222,185
+DK04,"Midtjylland",Denmark,931,0.2375,221,185
+RO31,"Sud-Muntenia",Romania,761,0.2836,216,180
+RO41,"Sud-Vest Oltenia",Romania,760,0.2836,216,180
+ITH3,"Veneto",Italy,685,0.3142,215,180
+DK01,"Hovedstaden",Denmark,904,0.2375,215,179
+DK03,"Syddanmark",Denmark,893,0.2375,212,177
+DK02,"Sjælland",Denmark,887,0.2375,211,176
+RO22,"Sud-Est",Romania,737,0.2836,209,175
+FRC2,"Franche-Comté",France,798,0.2485,198,166
+RO32,"Bucureşti-Ilfov",Romania,695,0.2836,197,165
+FRK1,"Auvergne",France,793,0.2485,197,165
+SK03,"Stredné Slovensko",Slovakia,985,0.1985,196,163
+FRK2,"Rhône-Alpes",France,785,0.2485,195,163
+FRF3,"Lorraine",France,781,0.2485,194,162
+NL13,"Drenthe",Netherlands,791,0.2440,193,161
+SK04,"Východné Slovensko",Slovakia,966,0.1985,192,160
+NL11,"Groningen",Netherlands,785,0.2440,192,160
+NL12,"Friesland (NL)",Netherlands,776,0.2440,189,158
+ITH5,"Emilia-Romagna",Italy,597,0.3142,187,157
+NL21,"Overijssel",Netherlands,768,0.2440,187,156
+FRF1,"Alsace",France,744,0.2485,185,154
+NL22,"Gelderland",Netherlands,752,0.2440,184,153
+NL23,"Flevoland",Netherlands,751,0.2440,183,153
+FRF2,"Champagne-Ardenne",France,737,0.2485,183,153
+NL35,"Utrecht",Netherlands,734,0.2440,179,150
+ITF1,"Abruzzo",Italy,569,0.3142,179,149
+NL32,"Noord-Holland",Netherlands,731,0.2440,178,149
+FRE2,"Picardie",France,716,0.2485,178,149
+FRC1,"Bourgogne",France,711,0.2485,177,148
+NL41,"Noord-Brabant",Netherlands,722,0.2440,176,147
+NL42,"Limburg (NL)",Netherlands,720,0.2440,176,147
+FRE1,"Nord-Pas de Calais",France,707,0.2485,176,147
+LU00,"Luxembourg",Luxembourg,867,0.2023,175,147
+FRD2,"Haute-Normandie",France,698,0.2485,174,145
+ES41,"Castilla y León",Spain,688,0.2509,173,144
+NL36,"Zuid-Holland",Netherlands,707,0.2440,173,144
+ITI2,"Umbria",Italy,546,0.3142,172,143
+SI03,"Vzhodna Slovenija",Slovenia,807,0.2118,171,143
+FRL0,"Provence-Alpes-Côte d’Azur",France,687,0.2485,171,143
+ITI3,"Marche",Italy,539,0.3142,169,141
+FRI2,"Limousin",France,681,0.2485,169,141
+FRD1,"Basse-Normandie",France,670,0.2485,166,139
+FR10,"Ile de France",France,668,0.2485,166,139
+SI04,"Zahodna Slovenija",Slovenia,784,0.2118,166,139
+EL53,"Dytiki Makedonia",Greece,688,0.2401,165,138
+NL34,"Zeeland",Netherlands,676,0.2440,165,138
+ES23,"La Rioja",Spain,653,0.2509,164,137
+SK02,"Západné Slovensko",Slovakia,821,0.1985,163,136
+FRB0,"Centre — Val de Loire",France,651,0.2485,162,135
+ITC3,"Liguria",Italy,511,0.3142,161,134
+SK01,"Bratislavský kraj",Slovakia,791,0.1985,157,131
+ITF2,"Molise",Italy,497,0.3142,156,130
+ITF5,"Basilicata",Italy,492,0.3142,155,129
+ITI1,"Toscana",Italy,488,0.3142,153,128
+FRJ2,"Midi-Pyrénées",France,614,0.2485,152,127
+FRH0,"Bretagne",France,609,0.2485,151,126
+ES24,"Aragón",Spain,601,0.2509,151,126
+FRG0,"Pays de la Loire",France,590,0.2485,147,122
+FRJ1,"Languedoc-Roussillon",France,578,0.2485,144,120
+ES22,"Comunidad Foral de Navarra",Spain,570,0.2509,143,119
+ITI4,"Lazio",Italy,451,0.3142,142,118
+ES13,"Cantabria",Spain,564,0.2509,142,118
+FRI3,"Poitou-Charentes",France,558,0.2485,139,116
+ES51,"Cataluña",Spain,546,0.2509,137,114
+ES42,"Castilla-La Mancha",Spain,529,0.2509,133,111
+EL51,"Anatoliki Makedonia, Thraki",Greece,551,0.2401,132,111
+ES30,"Comunidad de Madrid",Spain,526,0.2509,132,110
+ES12,"Principado de Asturias",Spain,524,0.2509,131,110
+ITF3,"Campania",Italy,415,0.3142,130,109
+HR06,"Sjeverna Hrvatska",Croatia,715,0.1816,130,108
+ES21,"País Vasco",Spain,516,0.2509,129,108
+EL61,"Thessalia",Greece,529,0.2401,127,106
+ES11,"Galicia",Spain,505,0.2509,127,106
+HR02,"Panonska Hrvatska",Croatia,691,0.1816,126,105
+FRI1,"Aquitaine",France,503,0.2485,125,104
+EL52,"Kentriki Makedonia",Greece,520,0.2401,125,104
+EL54,"Ipeiros",Greece,518,0.2401,124,104
+ITF6,"Calabria",Italy,391,0.3142,123,102
+HR05,"Grad Zagreb",Croatia,672,0.1816,122,102
+PT11,"Norte",Portugal,481,0.2367,114,95
+BG41,"Yugozapaden",Bulgaria,834,0.1341,112,93
+ITF4,"Puglia",Italy,355,0.3142,112,93
+EL64,"Sterea Elláda",Greece,449,0.2401,108,90
+HR03,"Jadranska Hrvatska",Croatia,592,0.1816,107,90
+ITG2,"Sardegna",Italy,339,0.3142,106,89
+FRM0,"Corse",France,424,0.2485,105,88
+ITG1,"Sicilia",Italy,312,0.3142,98,82
+EL65,"Peloponnisos",Greece,405,0.2401,97,81
+BG31,"Severozapaden",Bulgaria,721,0.1341,97,81
+BG42,"Yuzhen tsentralen",Bulgaria,719,0.1341,96,81
+EL63,"Dytiki Elláda",Greece,399,0.2401,96,80
+BG32,"Severen tsentralen",Bulgaria,702,0.1341,94,79
+HU31,"Észak-Magyarország",Hungary,819,0.1139,93,78
+ES52,"Comunitat Valenciana",Spain,368,0.2509,92,77
+ES43,"Extremadura",Spain,360,0.2509,90,75
+PT19,"Centro (PT)",Portugal,381,0.2367,90,75
+BG33,"Severoiztochen",Bulgaria,669,0.1341,90,75
+HU21,"Közép-Dunántúl",Hungary,773,0.1139,88,74
+HU32,"Észak-Alföld",Hungary,771,0.1139,88,73
+HU22,"Nyugat-Dunántúl",Hungary,764,0.1139,87,73
+HU12,"Pest",Hungary,762,0.1139,87,73
+HU33,"Dél-Alföld",Hungary,736,0.1139,84,70
+HU11,"Budapest",Hungary,733,0.1139,83,70
+HU23,"Dél-Dunántúl",Hungary,727,0.1139,83,69
+ES61,"Andalucía",Spain,320,0.2509,80,67
+BG34,"Yugoiztochen",Bulgaria,590,0.1341,79,66
+ES62,"Región de Murcia",Spain,302,0.2509,76,63
+EL30,"Attiki",Greece,312,0.2401,75,63
+EL41,"Voreio Aigaio",Greece,303,0.2401,73,61
+EL62,"Ionia Nisia",Greece,290,0.2401,70,58
+EL43,"Kriti",Greece,273,0.2401,66,55
+PT1C,"Alentejo",Portugal,269,0.2367,64,53
+ES53,"Illes Balears",Spain,231,0.2509,58,48
+PT1D,"Oeste e Vale do Tejo",Portugal,229,0.2367,54,45
+CY00,"Kýpros",Cyprus,195,0.2688,52,44
+PT1B,"Península de Setúbal",Portugal,208,0.2367,49,41
+PT15,"Algarve",Portugal,205,0.2367,49,41
+PT1A,"Grande Lisboa",Portugal,201,0.2367,48,40
+EL42,"Notio Aigaio",Greece,166,0.2401,40,33
+ES64,"Ciudad de Melilla",Spain,123,0.2509,31,26
+ES63,"Ciudad de Ceuta",Spain,74,0.2509,18,15
+MT00,"Malta",Malta,130,0.1268,16,14
+ES70,"Canarias",Spain,16,0.2509,4,3
