@@ -7,35 +7,35 @@ puesto,provincia,coste_octubre_abril_eur,coste_enero_eur,invierno_pasado_frente_
 6,"Teruel",173,35,-3
 7,"Segovia",173,35,-5
 8,"Lleida",168,35,-5
-9,"Zamora",167,34,-7
+9,"Zamora",168,34,-7
 10,"Ávila",166,34,-2
 11,"Valladolid",165,34,-6
 12,"La Rioja",163,33,-5
 13,"Huesca",156,33,-3
-14,"Araba/Álava",154,32,-8
-15,"Cuenca",153,33,-7
+14,"Araba/Álava",155,32,-8
+15,"Cuenca",154,33,-7
 16,"Salamanca",149,31,-5
 17,"Ourense",149,30,-7
 18,"Navarra",146,31,-7
 19,"Madrid",138,30,-4
 20,"Cantabria",137,28,-11
 21,"Barcelona",137,30,-9
-22,"Zaragoza",136,30,-6
-23,"Lugo",135,27,-8
-24,"Albacete",132,29,-8
+22,"Zaragoza",137,31,-6
+23,"Lugo",136,27,-8
+24,"Albacete",133,29,-8
 25,"Asturias",128,26,-8
 26,"Girona",126,28,-8
 27,"Granada",125,28,-5
 28,"Ciudad Real",122,28,-6
-29,"Toledo",121,28,-4
+29,"Toledo",122,28,-4
 30,"Gipuzkoa",117,26,-16
 31,"Castellón/Castelló",113,25,-6
-32,"Tarragona",109,25,-11
+32,"Tarragona",109,26,-11
 33,"Pontevedra",107,23,-12
 34,"Bizkaia",106,23,-19
 35,"A Coruña",102,21,-13
 36,"Jaén",101,24,-8
-37,"Valencia/València",99,23,-9
+37,"Valencia/València",100,23,-9
 38,"Cáceres",98,24,-6
 39,"Badajoz",94,23,-5
 40,"Córdoba",91,23,-7
@@ -43,7 +43,7 @@ puesto,provincia,coste_octubre_abril_eur,coste_enero_eur,invierno_pasado_frente_
 42,"Almería",81,19,-7
 43,"Alicante/Alacant",78,19,-14
 44,"Málaga",72,18,1
-45,"Huelva",67,18,-3
+45,"Huelva",68,18,-3
 46,"Sevilla",66,18,-7
 47,"Mallorca",63,16,-14
 48,"Menorca",62,16,-12
