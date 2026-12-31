@@ -1,55 +1,55 @@
 puesto,provincia,coste_octubre_abril_eur,coste_enero_eur,invierno_pasado_frente_a_media_10_anos_pct
-1,"Palencia",183,36,-6
-2,"León",183,35,-4
-3,"Soria",181,36,-5
-4,"Burgos",178,35,-5
-5,"Guadalajara",176,35,-4
-6,"Teruel",173,35,-3
-7,"Segovia",173,35,-5
-8,"Lleida",168,35,-5
-9,"Zamora",168,34,-7
-10,"Ávila",166,34,-2
-11,"Valladolid",165,34,-6
-12,"La Rioja",163,33,-5
-13,"Huesca",156,33,-3
-14,"Araba/Álava",155,32,-8
-15,"Cuenca",154,33,-7
-16,"Salamanca",149,31,-5
-17,"Ourense",149,30,-7
-18,"Navarra",146,31,-7
-19,"Madrid",138,30,-4
-20,"Cantabria",137,28,-11
-21,"Barcelona",137,30,-9
-22,"Zaragoza",137,31,-6
-23,"Lugo",136,27,-8
-24,"Albacete",133,29,-8
-25,"Asturias",128,26,-8
-26,"Girona",126,28,-8
-27,"Granada",125,28,-5
-28,"Ciudad Real",122,28,-6
-29,"Toledo",122,28,-4
-30,"Gipuzkoa",117,26,-16
-31,"Castellón/Castelló",113,25,-6
-32,"Tarragona",109,26,-11
-33,"Pontevedra",107,23,-12
-34,"Bizkaia",106,23,-19
-35,"A Coruña",102,21,-13
-36,"Jaén",101,24,-8
-37,"Valencia/València",100,23,-9
-38,"Cáceres",98,24,-6
-39,"Badajoz",94,23,-5
-40,"Córdoba",91,23,-7
-41,"Murcia",81,20,-11
-42,"Almería",81,19,-7
-43,"Alicante/Alacant",78,19,-14
-44,"Málaga",72,18,1
-45,"Huelva",68,18,-3
-46,"Sevilla",66,18,-7
-47,"Mallorca",63,16,-14
-48,"Menorca",62,16,-12
-49,"Eivissa y Formentera",60,16,-10
-50,"Cádiz",50,15,-12
-51,"Melilla",33,11,-19
+1,"Palencia",181,36,-6
+2,"León",180,35,-4
+3,"Soria",179,35,-5
+4,"Burgos",175,35,-5
+5,"Guadalajara",173,35,-4
+6,"Teruel",171,35,-3
+7,"Segovia",171,35,-5
+8,"Lleida",166,35,-5
+9,"Zamora",165,34,-7
+10,"Ávila",164,33,-2
+11,"Valladolid",163,34,-6
+12,"La Rioja",161,32,-5
+13,"Huesca",154,33,-3
+14,"Araba/Álava",153,31,-8
+15,"Cuenca",152,32,-7
+16,"Salamanca",147,31,-5
+17,"Ourense",147,30,-7
+18,"Navarra",144,31,-7
+19,"Madrid",136,30,-4
+20,"Cantabria",136,27,-11
+21,"Barcelona",135,30,-9
+22,"Zaragoza",135,30,-6
+23,"Lugo",134,27,-8
+24,"Albacete",131,29,-8
+25,"Asturias",126,25,-8
+26,"Girona",124,28,-8
+27,"Granada",124,27,-5
+28,"Ciudad Real",121,28,-6
+29,"Toledo",120,28,-4
+30,"Gipuzkoa",115,25,-16
+31,"Castellón/Castelló",111,25,-6
+32,"Tarragona",108,25,-11
+33,"Pontevedra",105,23,-12
+34,"Bizkaia",104,23,-19
+35,"A Coruña",101,21,-13
+36,"Jaén",99,24,-8
+37,"Valencia/València",98,23,-9
+38,"Cáceres",97,24,-6
+39,"Badajoz",93,23,-5
+40,"Córdoba",90,23,-7
+41,"Murcia",80,20,-11
+42,"Almería",80,19,-7
+43,"Alicante/Alacant",77,19,-14
+44,"Málaga",71,18,1
+45,"Huelva",67,18,-3
+46,"Sevilla",65,18,-7
+47,"Mallorca",62,16,-14
+48,"Menorca",62,15,-12
+49,"Eivissa y Formentera",60,15,-10
+50,"Cádiz",49,14,-12
+51,"Melilla",33,10,-19
 52,"Ceuta",19,7,-28
 53,"Gran Canaria",9,2,-22
 54,"Lanzarote",2,1,-72
