@@ -1,56 +1,56 @@
 puesto,provincia,coste_octubre_abril_eur,coste_enero_eur,invierno_pasado_frente_a_media_10_anos_pct
-1,"Palencia",181,36,-6
-2,"León",180,35,-4
-3,"Soria",179,35,-5
-4,"Burgos",175,35,-5
-5,"Guadalajara",173,35,-4
-6,"Teruel",171,35,-3
-7,"Segovia",171,35,-5
-8,"Lleida",166,35,-5
-9,"Zamora",165,34,-7
-10,"Ávila",164,33,-2
-11,"Valladolid",163,34,-6
-12,"La Rioja",161,32,-5
-13,"Huesca",154,33,-3
-14,"Araba/Álava",153,31,-8
-15,"Cuenca",152,32,-7
-16,"Salamanca",147,31,-5
-17,"Ourense",147,30,-7
-18,"Navarra",144,31,-7
-19,"Madrid",136,30,-4
-20,"Cantabria",136,27,-11
+1,"Palencia",180,35,-6
+2,"León",179,35,-4
+3,"Soria",177,35,-5
+4,"Burgos",174,34,-5
+5,"Guadalajara",172,35,-4
+6,"Teruel",170,34,-3
+7,"Segovia",170,34,-5
+8,"Lleida",164,34,-5
+9,"Zamora",164,33,-7
+10,"Ávila",163,33,-2
+11,"Valladolid",162,34,-6
+12,"La Rioja",160,32,-5
+13,"Huesca",153,32,-3
+14,"Araba/Álava",152,31,-8
+15,"Cuenca",151,32,-7
+16,"Salamanca",146,31,-5
+17,"Ourense",146,29,-7
+18,"Navarra",143,31,-7
+19,"Madrid",135,30,-4
+20,"Cantabria",135,27,-11
 21,"Barcelona",135,30,-9
-22,"Zaragoza",135,30,-6
-23,"Lugo",134,27,-8
-24,"Albacete",131,29,-8
-25,"Asturias",126,25,-8
-26,"Girona",124,28,-8
-27,"Granada",124,27,-5
-28,"Ciudad Real",121,28,-6
-29,"Toledo",120,28,-4
+22,"Zaragoza",134,30,-6
+23,"Lugo",133,27,-8
+24,"Albacete",130,28,-8
+25,"Asturias",125,25,-8
+26,"Girona",123,27,-8
+27,"Granada",123,27,-5
+28,"Ciudad Real",120,28,-6
+29,"Toledo",119,28,-4
 30,"Gipuzkoa",115,25,-16
-31,"Castellón/Castelló",111,25,-6
-32,"Tarragona",108,25,-11
-33,"Pontevedra",105,23,-12
+31,"Castellón/Castelló",110,25,-6
+32,"Tarragona",107,25,-11
+33,"Pontevedra",105,22,-12
 34,"Bizkaia",104,23,-19
-35,"A Coruña",101,21,-13
+35,"A Coruña",100,21,-13
 36,"Jaén",99,24,-8
 37,"Valencia/València",98,23,-9
-38,"Cáceres",97,24,-6
-39,"Badajoz",93,23,-5
-40,"Córdoba",90,23,-7
+38,"Cáceres",96,23,-6
+39,"Badajoz",92,23,-5
+40,"Córdoba",90,22,-7
 41,"Murcia",80,20,-11
 42,"Almería",80,19,-7
-43,"Alicante/Alacant",77,19,-14
+43,"Alicante/Alacant",76,19,-14
 44,"Málaga",71,18,1
-45,"Huelva",67,18,-3
+45,"Huelva",66,17,-3
 46,"Sevilla",65,18,-7
 47,"Mallorca",62,16,-14
-48,"Menorca",62,15,-12
-49,"Eivissa y Formentera",60,15,-10
+48,"Menorca",61,15,-12
+49,"Eivissa y Formentera",59,15,-10
 50,"Cádiz",49,14,-12
 51,"Melilla",33,10,-19
 52,"Ceuta",19,7,-28
-53,"Gran Canaria",9,2,-22
+53,"Gran Canaria",8,2,-22
 54,"Lanzarote",2,1,-72
 55,"Fuerteventura",1,0,-50
