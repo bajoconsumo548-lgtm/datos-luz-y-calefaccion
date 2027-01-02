@@ -1,0 +1,41 @@
+type,model,code,litres_per_day,watts,watts_low_setting,watts_in_20c_room,kwh_per_litre,pence_per_hour,pence_per_litre,electricity_pence_per_kwh
+compressor,"Comfee Easy Dry 16L","MDDF-16DEN7",16,330,,,0.495,10.8,16.2,32.69
+compressor,"Comfee Easy Dry 20L","MDDF-20DEN7",20,360,,,0.432,11.8,14.1,32.69
+compressor,"De'Longhi AriaDry Evo 12L","DEP212",12,190,,,0.380,6.2,12.4,32.69
+compressor,"De'Longhi AriaDry Evo 14L","DEP214",14,215,,,0.369,7.0,12.0,32.69
+compressor,"De'Longhi AriaDry Multi 14L","DEX214RF",14,300,,,0.514,9.8,16.8,32.69
+compressor,"De'Longhi AriaDry Evo 16L","DEP216",16,205,,,0.307,6.7,10.1,32.69
+compressor,"De'Longhi AriaDry Multi 16L","DEXD216RF",16,285,,,0.427,9.3,14.0,32.69
+compressor,"Devola 12L Low Energy","DV12L",12,185,,,0.370,6.0,12.1,32.69
+compressor,"Devola 20L Low Energy","DV20L",20,378,,,0.454,12.4,14.8,32.69
+compressor,"EcoAir DC12 MK3","",12,240,210,,0.480,7.8,15.7,32.69
+compressor,"electriQ 10L","CD10P",10,180,,,0.432,5.9,14.1,32.69
+compressor,"electriQ 12L","CD12LE",12,180,,,0.360,5.9,11.8,32.69
+compressor,"electriQ 20L","CD20LE",20,250,,,0.300,8.2,9.8,32.69
+compressor,"Honeywell 12L","TP-FIT",12,210,,,0.420,6.9,13.7,32.69
+compressor,"Meaco MeacoDry ABC 10L","",10,198,,152,0.475,6.5,15.5,32.69
+compressor,"Meaco MeacoDry Arete One 10L","",10,199,,151,0.478,6.5,15.6,32.69
+compressor,"Meaco 12L Low Energy","12L LE",12,200,,157,0.400,6.5,13.1,32.69
+compressor,"Meaco MeacoDry ABC 12L","",12,204,,149,0.408,6.7,13.3,32.69
+compressor,"Meaco MeacoDry Arete One 12L","",12,198,,151,0.396,6.5,12.9,32.69
+compressor,"Meaco MeacoDry Arete Two 12L","",12,182,,136,0.364,5.9,11.9,32.69
+compressor,"Meaco 20L Low Energy","20L LE",20,262,,219,0.314,8.6,10.3,32.69
+compressor,"Meaco MeacoDry Arete One 20L","",20,250,,216,0.300,8.2,9.8,32.69
+compressor,"Meaco MeacoDry Arete One 25L","",25,310,,267,0.298,10.1,9.7,32.69
+compressor,"Pro Breeze 6L","PB-D-26",6,150,,,0.600,4.9,19.6,32.69
+compressor,"Pro Breeze 12L","PB-18",12,200,,,0.400,6.5,13.1,32.69
+compressor,"Pro Breeze 12L (2L tank)","PB-D-27",12,190,,,0.380,6.2,12.4,32.69
+compressor,"Pro Breeze OmniDry 12L","",12,200,,,0.400,6.5,13.1,32.69
+compressor,"Pro Breeze 20L","PB-D-23",20,440,,,0.528,14.4,17.3,32.69
+compressor,"Pro Breeze OmniDry 20L Smart","PB-D-24-WF",20,330,,,0.396,10.8,12.9,32.69
+compressor,"Russell Hobbs 10L","RHDH1001",10,340,,,0.816,11.1,26.7,32.69
+compressor,"Russell Hobbs 20L","RHDH2002B",20,440,,,0.528,14.4,17.3,32.69
+desiccant,"De'Longhi AriaDry Light","DNS65",6,520,,,2.080,17.0,68.0,32.69
+desiccant,"EcoAir DD1 Classic MK6","",7.5,580,300,,1.856,19.0,60.7,32.69
+desiccant,"EcoAir DD1 Simple MK3","",7.5,580,300,,1.856,19.0,60.7,32.69
+desiccant,"EcoAir DD2 Simple","",9,570,260,,1.520,18.6,49.7,32.69
+desiccant,"EcoAir DD3 Classic MK3","",11,735,420,,1.604,24.0,52.4,32.69
+desiccant,"Meaco DD8L Junior","",8,650,330,,1.950,21.2,63.7,32.69
+desiccant,"Meaco DD8L Zambezi","",8,660,350,,1.980,21.6,64.7,32.69
+desiccant,"Pro Breeze 10L Desiccant","PB-10",10,620,370,,1.488,20.3,48.6,32.69
+mini,"Pro Breeze 1500ml Mini","",0.5,40,,,1.920,1.3,62.8,32.69
